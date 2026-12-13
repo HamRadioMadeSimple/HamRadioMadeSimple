@@ -1,8 +1,8 @@
 # Ham Radio Made Simple · KW3KW
 
 **Free ham radio software for Windows and Linux** — rig control through flrig, a station list
-that tunes your radio, live JS8Call maps and chat, an offline callsign lookup, and a launcher that opens them all
-in order with one click.
+that tunes your radio, live JS8Call maps and chat, an offline callsign lookup, a launcher that opens them all
+in order with one click, and a clock setter that keeps FT8 and JS8Call on time from WWV with no internet.
 Made by KW3KW of the [Ham Radio Made Simple](https://www.youtube.com/@hamradiomadesimple)
 YouTube channel, for hams who want things to just work.
 
@@ -21,6 +21,7 @@ Every download is free. The **Download** link always gets the newest version.
 | **[JS8FastChat](https://github.com/HamRadioMadeSimple/JS8FastChat)** | Compact chat window for working one JS8Call station; companion to JS8Map Spotter | JS8Call | [Download](https://github.com/HamRadioMadeSimple/JS8FastChat/releases/latest) · [Guides](https://github.com/HamRadioMadeSimple/JS8FastChat/tree/main/docs) · [Video](https://youtu.be/yx9uM26-_6w) |
 | **[FCC Lookup](https://github.com/HamRadioMadeSimple/FCC_Lookup)** | Offline callsign lookup for the U.S. and Canada, with distance and bearing | — | [Download](https://github.com/HamRadioMadeSimple/FCC_Lookup/releases/latest) · [Guides](https://github.com/HamRadioMadeSimple/FCC_Lookup/tree/main/docs) · [Video](https://youtu.be/RjpGs27fzLI) |
 | **[DigiApp Launcher](https://github.com/HamRadioMadeSimple/DigiApp-Launcher)** | Opens your digital-mode programs in order, waiting between each one, from one click on the taskbar or panel; Close Open Apps shuts them down in reverse (tray programs such as Kleopatra too); a separate pencil Edit icon changes your lists | flrig, JS8Call, Fldigi, WSJT-X and the apps above | [Download](https://github.com/HamRadioMadeSimple/DigiApp-Launcher/releases/latest) · [Guides](https://github.com/HamRadioMadeSimple/DigiApp-Launcher/tree/main/docs) |
+| **[WWVSync](https://github.com/HamRadioMadeSimple/WWVSync)** | Sets your PC clock from WWV heard on your own radio, so FT8 and JS8Call stay on time with no internet; puts the radio back afterwards | flrig | [Download](https://github.com/HamRadioMadeSimple/WWVSync/releases/latest) · [Guides](https://github.com/HamRadioMadeSimple/WWVSync/tree/main/docs) · [Video](https://youtu.be/aQ45QGor_Pk) |
 
 <p>
   <a href="https://github.com/HamRadioMadeSimple/RigPanel"><img src="images/rigpanel.webp" alt="RigPanel controlling an IC-7300" width="49%"></a>
